@@ -1,0 +1,12 @@
+body{
+  font-family: Arial;
+  background:#f4f4f4;
+}
+
+form{
+  width:400px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
